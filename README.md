@@ -11,7 +11,7 @@ The project uses Power BI Desktop to transform retail data into meaningful busin
 
 ## Project Objectives
 
-- Analyze overall sales, net sales, costs, and profitability.
+- Analyze overall gross sales, net sales, costs, and profitability.
 - Track sales and profit trends over time.
 - Identify top-performing products and product categories.
 - Analyze top customer performance and regional performance.
